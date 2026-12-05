@@ -1,0 +1,133 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Focusly design tokens.
+ * Brand: Midnight #111827 · Cloud #F6F7FB · Indigo #4F46E5
+ *        Teal #0F9D8A · Amber #D97706 · Red #DC2626
+ */
+:root {
+  --background: #f6f7fb;
+  --foreground: #111827;
+  --surface: #ffffff;
+  --surface-foreground: #111827;
+  --muted: #eef0f5;
+  --muted-foreground: #5b6272;
+  --border: #e3e6ee;
+  --input: #d9dde7;
+  --ring: #4f46e5;
+
+  --primary: #4f46e5;
+  --primary-foreground: #ffffff;
+  --primary-soft: #eeedfd;
+  --secondary: #eef0f5;
+  --secondary-foreground: #111827;
+  --accent: #eef0f5;
+  --accent-foreground: #111827;
+
+  --success: #0b7d6e; /* Teal, darkened for 4.5:1 text contrast on light */
+  --success-soft: #e3f5f2;
+  --warning: #b45309; /* Amber, darkened for text contrast on light */
+  --warning-soft: #fdf3e3;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --destructive-soft: #fdecec;
+
+  --sidebar: #ffffff;
+  --radius: 0.625rem; /* 10px */
+}
+
+.dark {
+  --background: #0b0f19;
+  --foreground: #e8eaf0;
+  --surface: #111827;
+  --surface-foreground: #e8eaf0;
+  --muted: #1a2233;
+  --muted-foreground: #9aa3b5;
+  --border: #232c3d;
+  --input: #2c3649;
+  --ring: #818cf8;
+
+  --primary: #6366f1;
+  --primary-foreground: #ffffff;
+  --primary-soft: #1e1f4a;
+  --secondary: #1a2233;
+  --secondary-foreground: #e8eaf0;
+  --accent: #1a2233;
+  --accent-foreground: #e8eaf0;
+
+  --success: #2dd4bf;
+  --success-soft: #0d2e2b;
+  --warning: #f59e0b;
+  --warning-soft: #33240b;
+  --destructive: #f87171;
+  --destructive-foreground: #111827;
+  --destructive-soft: #3a1515;
+
+  --sidebar: #111827;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-foreground: var(--surface-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-soft: var(--destructive-soft);
+  --color-sidebar: var(--sidebar);
+
+  --radius-sm: calc(var(--radius) - 2px); /* 8px */
+  --radius-md: var(--radius); /* 10px */
+  --radius-lg: calc(var(--radius) + 2px); /* 12px */
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "title": "Focusly",
+    "description": "Clareza para priorizar. Foco para executar."
+  },
+  "brand": {
+    "name": "Focusly",
+    "tagline": "Clareza para priorizar. Foco para executar."
+  },
+  "common": {
+    "loading": "Carregando…",
+    "close": "Fechar",
+    "save": "Salvar",
+    "saving": "Salvando…",
+    "skipToContent": "Pular para o conteúdo principal",
+    "unexpectedError": "Algo deu errado. Tente novamente.",
+    "tryAgain": "Tentar novamente",
+    "saved": "Alterações salvas"
+  },
+  "nav": {
+    "label": "Navegação principal",
+    "overview": "Visão geral",
+    "inbox": "Caixa de entrada",
+    "tasks": "Minhas tarefas",
+    "focus": "Modo Foco",
+    "insights": "Insights",
+    "settings": "Configurações",
+    "openMenu": "Abrir menu de navegação",
+    "collapse": "Recolher barra lateral",
+    "expand": "Expandir barra lateral"
+  },
+  "account": {
+    "menu": "Menu da conta",
+    "signOut": "Sair",
+    "settings": "Configurações"
+  },
+  "locale": {
+    "label": "Idioma",
+    "pt-BR": "Português (Brasil)",
+    "en": "English"
+  },
+  "theme": {
+    "label": "Tema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema"
+  },
+  "auth": {
+    "email": "E-mail",
+    "password": "Senha",
+    "newPassword": "Nova senha",
+    "confirmPassword": "Confirmar senha",
+    "passwordHint": "No mínimo 8 caracteres.",
+    "login": {
+      "title": "Entrar no Focusly",
+      "description": "Bom te ver de novo. Continue de onde parou.",
+      "submit": "Entrar",
+      "pending": "Entrando…",
+      "forgot": "Esqueceu sua senha?",
+      "noAccount": "Ainda não tem conta?",
+      "signupLink": "Criar conta"
+    },
+    "signup": {
+      "title": "Crie sua conta",
+      "description": "Transforme listas longas de tarefas em planos diários realistas.",
+      "submit": "Criar conta",
+      "pending": "Criando conta…",
+      "hasAccount": "Já tem uma conta?",
+      "loginLink": "Entrar",
+      "checkEmailTitle": "Confira seu e-mail",
+      "checkEmail": "Enviamos um link de confirmação para {email}. Abra-o para ativar sua conta."
+    },
+    "forgot": {
+      "title": "Redefinir senha",
+      "description": "Informe o e-mail da sua conta e enviaremos um link para criar uma nova senha.",
+      "submit": "Enviar link",
+      "pending": "Enviando…",
+      "sent": "Se existir uma conta para {email}, o link de redefinição já está a caminho.",
+      "back": "Voltar para o login"
+    },
+    "reset": {
+      "title": "Escolha uma nova senha",
+      "description": "A nova senha substitui a anterior imediatamente.",
+      "submit": "Atualizar senha",
+      "pending": "Atualizando…",
+      "success": "Senha atualizada.",
+      "expired": "Este link de redefinição é inválido ou expirou. Solicite um novo.",
+      "requestNew": "Solicitar novo link"
+    },
+    "errors": {
+      "invalidEmail": "Informe um e-mail válido.",
+      "passwordTooShort": "Use no mínimo 8 caracteres.",
+      "passwordTooLong": "Use no máximo 72 caracteres.",
+      "passwordsDontMatch": "As senhas não coincidem.",
+      "invalidCredentials": "E-mail ou senha incorretos.",
+      "emailNotConfirmed": "Confirme seu e-mail antes de entrar. Procure o link na sua caixa de entrada.",
+      "userExists": "Já existe uma conta com este e-mail.",
+      "weakPassword": "Esta senha é fraca ou apareceu em um vazamento de dados. Escolha outra.",
+      "rateLimited": "Muitas tentativas. Aguarde um pouco e tente novamente.",
+      "linkInvalid": "Este link é inválido ou expirou.",
+      "generic": "Não foi possível concluir. Tente novamente."
+    }
+  },
+  "pages": {
+    "dashboard": {
+      "title": "Visão geral",
+      "greeting": {
+        "morning": "Bom dia",
+        "afternoon": "Boa tarde",
+        "evening": "Boa noite"
+      }
+    },
+    "inbox": { "title": "Caixa de entrada", "description": "Registre tarefas rapidamente e organize depois." },
+    "tasks": { "title": "Minhas tarefas", "description": "Planeje, priorize e acompanhe cada tarefa." },
+    "focus": { "title": "Modo Foco", "description": "Trabalhe em sessões de foco com pausas planejadas." },
+    "insights": { "title": "Insights", "description": "Entenda seus padrões de produtividade a partir dos seus próprios dados." },
+    "settings": {
+      "title": "Configurações",
+      "description": "Gerencie seu perfil e suas preferências.",
+      "preferences": "Preferências",
+      "preferencesDescription": "Idioma e aparência ficam salvos na sua conta e acompanham você em qualquer dispositivo.",
+      "account": "Conta",
+      "signedInAs": "Conectado como {email}"
+    },
+    "underConstruction": {
+      "title": "Disponível em uma próxima versão",
+      "description": "Esta seção faz parte do roadmap do Focusly e ainda não está disponível. Sua conta, idioma e tema já funcionam."
+    }
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "A página que você procura não existe ou foi movida.",
+    "home": "Ir para a Visão geral"
+  },
+  "error": {
+    "title": "Algo deu errado",
+    "description": "Ocorreu um erro inesperado. Seus dados estão seguros; tente novamente em instantes."
+  }
+}

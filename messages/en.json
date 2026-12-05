@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "title": "Focusly",
+    "description": "Clarity to prioritize. Focus to execute."
+  },
+  "brand": {
+    "name": "Focusly",
+    "tagline": "Clarity to prioritize. Focus to execute."
+  },
+  "common": {
+    "loading": "Loading…",
+    "close": "Close",
+    "save": "Save",
+    "saving": "Saving…",
+    "skipToContent": "Skip to main content",
+    "unexpectedError": "Something went wrong. Please try again.",
+    "tryAgain": "Try again",
+    "saved": "Changes saved"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "overview": "Overview",
+    "inbox": "Inbox",
+    "tasks": "My Tasks",
+    "focus": "Focus Mode",
+    "insights": "Insights",
+    "settings": "Settings",
+    "openMenu": "Open navigation menu",
+    "collapse": "Collapse sidebar",
+    "expand": "Expand sidebar"
+  },
+  "account": {
+    "menu": "Account menu",
+    "signOut": "Sign out",
+    "settings": "Settings"
+  },
+  "locale": {
+    "label": "Language",
+    "pt-BR": "Português (Brasil)",
+    "en": "English"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm password",
+    "passwordHint": "At least 8 characters.",
+    "login": {
+      "title": "Sign in to Focusly",
+      "description": "Welcome back. Pick up where you left off.",
+      "submit": "Sign in",
+      "pending": "Signing in…",
+      "forgot": "Forgot your password?",
+      "noAccount": "Don't have an account?",
+      "signupLink": "Create one"
+    },
+    "signup": {
+      "title": "Create your account",
+      "description": "Start turning long task lists into realistic daily plans.",
+      "submit": "Create account",
+      "pending": "Creating account…",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Sign in",
+      "checkEmailTitle": "Check your email",
+      "checkEmail": "We sent a confirmation link to {email}. Open it to activate your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "description": "Enter your account email and we'll send you a link to choose a new password.",
+      "submit": "Send reset link",
+      "pending": "Sending…",
+      "sent": "If an account exists for {email}, a reset link is on its way.",
+      "back": "Back to sign in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "description": "Your new password replaces the old one immediately.",
+      "submit": "Update password",
+      "pending": "Updating…",
+      "success": "Password updated.",
+      "expired": "This reset link is invalid or has expired. Request a new one.",
+      "requestNew": "Request a new link"
+    },
+    "errors": {
+      "invalidEmail": "Enter a valid email address.",
+      "passwordTooShort": "Use at least 8 characters.",
+      "passwordTooLong": "Use at most 72 characters.",
+      "passwordsDontMatch": "Passwords don't match.",
+      "invalidCredentials": "Incorrect email or password.",
+      "emailNotConfirmed": "Confirm your email before signing in. Check your inbox for the link.",
+      "userExists": "An account with this email already exists.",
+      "weakPassword": "This password is too weak or has appeared in a data breach. Choose another.",
+      "rateLimited": "Too many attempts. Wait a moment and try again.",
+      "linkInvalid": "This link is invalid or has expired.",
+      "generic": "We couldn't complete that. Please try again."
+    }
+  },
+  "pages": {
+    "dashboard": {
+      "title": "Overview",
+      "greeting": {
+        "morning": "Good morning",
+        "afternoon": "Good afternoon",
+        "evening": "Good evening"
+      }
+    },
+    "inbox": { "title": "Inbox", "description": "Capture tasks quickly and organize them later." },
+    "tasks": { "title": "My Tasks", "description": "Plan, prioritize and track every task." },
+    "focus": { "title": "Focus Mode", "description": "Work in focused sessions with planned breaks." },
+    "insights": { "title": "Insights", "description": "Understand your productivity patterns from your own data." },
+    "settings": {
+      "title": "Settings",
+      "description": "Manage your profile and preferences.",
+      "preferences": "Preferences",
+      "preferencesDescription": "Language and appearance are saved to your account and follow you across devices.",
+      "account": "Account",
+      "signedInAs": "Signed in as {email}"
+    },
+    "underConstruction": {
+      "title": "Coming in a later release",
+      "description": "This section is part of the Focusly roadmap and isn't available yet. Your account, language and theme settings already work."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has moved.",
+    "home": "Go to Overview"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "description": "An unexpected error occurred. Your data is safe; try again in a moment."
+  }
+}
